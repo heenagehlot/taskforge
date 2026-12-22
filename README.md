@@ -205,9 +205,9 @@ The owner must complete 3–5 genuine Code0 activities and replace each `PENDING
 
 ## GitHub submission status
 
-Target repository: `https://github.com/heenagehlot/taskforge`
+Public repository: https://github.com/heenagehlot/taskforge
 
-The repository has not been created or pushed because the local environment did not have an authenticated GitHub CLI session or configured Git credentials. No repository URL is claimed as live until it is created under `heenagehlot`, made public, and verified.
+The repository was created under the `heenagehlot` account and the local `main` branch was pushed successfully.
 
 ## Important code paths
 
