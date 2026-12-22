@@ -157,9 +157,20 @@ Build the frontend:
 npm run build
 ```
 
-Actual automated result: 7 tests passed and 0 failed. The suite verifies health, create/read, validation, update/delete, search/filter combinations, summary/overdue counts, and malformed/missing IDs using an isolated in-memory MongoDB.
+Actual automated result: 10 tests passed and 0 failed. The suite verifies health, create/read, validation, update/delete, description/title search, filter and sort validation, sorting modes, summary/overdue counts, invalid due dates, missing records, and malformed/missing IDs using an isolated in-memory MongoDB.
 
-Manual browser verification performed: the application loaded in a browser, the empty state appeared, a task was created through the form, dashboard counts updated, the created task appeared in the list, and search was exercised. Genuine screenshots are included for the dashboard, task list, create form, search/filter state, and mobile viewport. Edit, delete confirmation, sorting, and overdue behavior should receive additional manual verification before final submission if they are to be claimed as completed.
+Actual manual browser verification performed:
+
+- The application loaded with the MongoDB-backed summary cards and empty-state/created-task states.
+- A task was created through the form and appeared in the task list.
+- The task was edited, including title and status.
+- A past-due incomplete task displayed the `Overdue` indicator and increased the overdue summary count.
+- A past-due completed task was not marked overdue.
+- Combined title search, status, priority, category, and due-date sorting were exercised.
+- A confirmed browser delete removed a task and refreshed the summary counts.
+- Genuine desktop and 390px mobile viewport screenshots were captured.
+
+The edit/delete and combined-filter checks require the browser viewport to remain at a stable desktop size for reliable interaction, but the workflows were exercised successfully.
 
 ## Screenshots
 
@@ -173,14 +184,30 @@ Genuine screenshots generated from the running application:
 
 ## Code0 usage
 
-The Code0 VS Code extension is installed (`frigga.code0`, versions 2.3.5 and 2.3.6 were found locally). Actual task-by-task Code0 development activities and independent verification have not been claimed here. The owner should record only real interactions, prompts or feature usage, and verified outcomes after using the extension.
+The Code0 VS Code extension is installed (`frigga.code0`, versions 2.3.5 and 2.3.6 were found locally). This section intentionally does not claim any unperformed interaction.
+
+The owner must complete 3–5 genuine Code0 activities and replace each `PENDING` slot below with actual details.
+
+| Slot | Development activity | Actual Code0 assistance | Independent verification | Actual outcome |
+|---|---|---|---|---|
+| 1 | PENDING | PENDING | PENDING | PENDING |
+| 2 | PENDING | PENDING | PENDING | PENDING |
+| 3 | PENDING | PENDING | PENDING | PENDING |
+| 4 | PENDING | PENDING | PENDING | PENDING |
+| 5 | PENDING | PENDING | PENDING | PENDING |
 
 ## Known limitations
+- Single-user application with no authentication.
+- MongoDB must be running or supplied by an accessible connection string.
+- Code0 activities remain pending and must be performed by the owner.
+- The GitHub repository has not been created or pushed because no authenticated GitHub session or GitHub CLI credentials were available during this pass.
+- No deployment pipeline or hosted demo URL is configured.
 
-- Single-user application with no authentication
-- MongoDB must be running or supplied by an accessible connection string
-- Screenshot and manual test evidence remains pending
-- No deployment pipeline or hosted demo URL is configured
+## GitHub submission status
+
+Target repository: `https://github.com/heenagehlot/taskforge`
+
+The repository has not been created or pushed because the local environment did not have an authenticated GitHub CLI session or configured Git credentials. No repository URL is claimed as live until it is created under `heenagehlot`, made public, and verified.
 
 ## Important code paths
 
